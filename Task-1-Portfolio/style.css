@@ -1,0 +1,407 @@
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0f172a;
+    color: #f1f5f9;
+    line-height: 1.7;
+}
+
+/* Navigation Bar */
+header {
+    background: #1e293b;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 8%;
+}
+
+.logo {
+    color: #a78bfa;
+    font-size: 28px;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #a78bfa;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 6px;
+    font-size: 18px;
+}
+
+.menu-btn {
+    display: none;
+}
+
+/* Home Section */
+.hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 50px 20px;
+    background: linear-gradient(135deg, #0f172a, #312e81);
+}
+
+.hero-content h1 {
+    font-size: 55px;
+    color: #a78bfa;
+    margin: 10px 0;
+}
+
+.hero-content h3 {
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.hero-content p {
+    max-width: 650px;
+    margin: 10px auto;
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    background: #7c3aed;
+    color: white;
+    padding: 12px 24px;
+    margin: 15px 8px;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #a78bfa;
+    transform: translateY(-3px);
+}
+
+/* Common Sections */
+.section {
+    padding: 75px 10%;
+    text-align: center;
+}
+
+.section h2 {
+    font-size: 32px;
+    color: #a78bfa;
+    margin-bottom: 25px;
+}
+
+.section p {
+    max-width: 850px;
+    margin: auto;
+}
+
+/* Skills */
+.skills-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.skill {
+    background: #1e293b;
+    border: 1px solid #7c3aed;
+    padding: 15px 30px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.skill:hover {
+    background: #7c3aed;
+    transform: translateY(-5px);
+}
+
+/* Projects */
+.projects-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+}
+
+.project-card {
+    background: #1e293b;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #334155;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    border-color: #a78bfa;
+}
+
+.project-card h3 {
+    color: #a78bfa;
+    margin-bottom: 12px;
+}
+
+/* Contact */
+#contact a {
+    color: #a78bfa;
+}
+
+/* Footer */
+footer {
+    background: #1e293b;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Light Theme */
+body.light-theme {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+body.light-theme header,
+body.light-theme footer,
+body.light-theme .skill,
+body.light-theme .project-card {
+    background: #e2e8f0;
+    color: #1e293b;
+}
+
+body.light-theme .nav-links a {
+    color: #1e293b;
+}
+
+body.light-theme .hero {
+    background: linear-gradient(135deg, #e0e7ff, #c4b5fd);
+    color: #1e293b;
+}
+
+/* Mobile Responsive Design */
+@media (max-width: 768px) {
+
+    .navbar {
+        padding: 15px 5%;
+        flex-wrap: wrap;
+    }
+
+    .logo {
+        font-size: 23px;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        text-align: center;
+        padding: 20px;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+    
+    .hero {
+        min-height: 75vh;
+        padding: 40px 15px;
+    }
+
+    .hero-content h1 {
+        font-size: 38px;
+    }
+
+    .hero-content h3 {
+        font-size: 18px;
+    }
+
+    .hero-content p {
+        font-size: 14px;
+    }
+
+
+    .section {
+        padding: 50px 6%;
+    }
+
+    .section h2 {
+        font-size: 27px;
+    }
+
+    .skills-container {
+        gap: 12px;
+    }
+
+    .skill {
+        padding: 10px 18px;
+    }
+
+    .projects-container,
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+
+    .project-card,
+    .contact-card {
+        padding: 20px;
+    }
+
+    #backToTop {
+        bottom: 15px;
+        right: 15px;
+    }
+}
+
+/* Project Technology Tags */
+.project-card span {
+    display: inline-block;
+    background: #312e81;
+    color: white;
+    padding: 5px 12px;
+    margin: 8px 3px;
+    border-radius: 5px;
+    font-size: 13px;
+}
+
+.project-card .btn {
+    margin-top: 15px;
+}
+
+/* Contact Section */
+.contact-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.contact-card {
+    background: #1e293b;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #7c3aed;
+    transition: 0.3s;
+}
+
+.contact-card:hover {
+    transform: translateY(-6px);
+}
+
+.contact-card h3 {
+    color: #a78bfa;
+    margin-bottom: 12px;
+}
+
+.contact-card p {
+    margin-bottom: 10px;
+}
+
+body.light-theme .contact-card {
+    background: #e2e8f0;
+    color: #1e293b;
+}
+
+/* Hero Animation */
+.hero-content {
+    animation: fadeIn 1.5s ease-in-out;
+}
+
+/* Fade In Animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Section Animation */
+.section {
+    animation: appear 1s ease-in-out;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0.7;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+/* Project Card Hover Animation */
+.project-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(124, 58, 237, 0.25);
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+/* Back To Top Button */
+#backToTop {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background: #7c3aed;
+    color: white;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    font-size: 24px;
+    display: none;
+    z-index: 100;
+}
+
+#backToTop:hover {
+    background: #a78bfa;
+}
+
+
